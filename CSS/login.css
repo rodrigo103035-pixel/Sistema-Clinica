@@ -1,0 +1,360 @@
+/* ===== CORES DO HOSPITAL EINSTEIN ===== */
+:root{
+    --branco: #ffffff;
+    --fundo: #f7f8fb;
+    --azul: #0b2a5b;
+    --azul-claro: #1d4b8f;
+    --dourado: #c9a24a;
+    --dourado-claro: #e3c77d;
+    --texto: #1f2a3c;
+    --texto-suave: #6b7588;
+    --borda: #dfe3ea;
+}
+
+*{
+    box-sizing: border-box;
+}
+
+html, body{
+    margin: 0;
+    min-height: 100%;
+}
+
+body{
+    font-family: "Inter", "Segoe UI", Arial, sans-serif;
+    background: var(--fundo);
+    color: var(--texto);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+}
+
+/* ===== CAIXA PRINCIPAL ===== */
+.login{
+    width: 100%;
+    max-width: 980px;
+    min-height: 580px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: var(--branco);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(11, 42, 91, 0.12);
+    border-top: 4px solid var(--dourado);
+}
+
+/* ===== LADO AZUL ===== */
+.apresentacao{
+    position: relative;
+    background: linear-gradient(160deg, var(--azul) 0%, var(--azul-claro) 100%);
+    color: var(--branco);
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+}
+
+/* círculos dourados decorativos */
+.apresentacao::before,
+.apresentacao::after{
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    border: 1px solid rgba(201, 162, 74, 0.35);
+    pointer-events: none;
+}
+.apresentacao::before{
+    width: 360px;
+    height: 360px;
+    right: -140px;
+    bottom: -120px;
+}
+.apresentacao::after{
+    width: 240px;
+    height: 240px;
+    right: -80px;
+    bottom: -60px;
+    border-color: rgba(201, 162, 74, 0.2);
+}
+
+.marca{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    position: relative;
+}
+
+.emblema{
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: var(--branco);
+    display: grid;
+    place-items: center;
+}
+.emblema svg{
+    width: 24px;
+    height: 24px;
+    fill: var(--dourado);
+}
+
+.marca-nome{
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 24px;
+    letter-spacing: 0.5px;
+}
+.marca-nome strong{
+    color: var(--dourado-claro);
+    font-weight: 700;
+}
+
+.apresentacao-texto{
+    position: relative;
+}
+
+.linha-dourada{
+    display: block;
+    width: 56px;
+    height: 3px;
+    background: var(--dourado);
+    border-radius: 2px;
+    margin-bottom: 20px;
+}
+
+.apresentacao h1{
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-weight: 600;
+    font-size: clamp(30px, 4vw, 42px);
+    line-height: 1.15;
+    margin: 0 0 14px;
+}
+
+.apresentacao p{
+    margin: 0;
+    color: rgba(255, 255, 255, 0.78);
+    line-height: 1.6;
+    max-width: 320px;
+}
+
+.rodape-apresentacao{
+    position: relative;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.55) !important;
+}
+
+/* ===== LADO BRANCO (FORMULÁRIO) ===== */
+.area-form{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+}
+
+.formulario{
+    width: 100%;
+    max-width: 340px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-cabecalho h2{
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--azul);
+    margin: 0;
+}
+.form-cabecalho p{
+    margin: 4px 0 28px;
+    color: var(--texto-suave);
+}
+
+.campo{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 18px;
+}
+
+label{
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--azul);
+    margin-bottom: 8px;
+}
+
+input[type="email"],
+input[type="password"],
+input[type="text"]{
+    width: 100%;
+    height: 46px;
+    padding: 0 14px;
+    border: 1px solid var(--borda);
+    border-radius: 10px;
+    background: var(--branco);
+    color: var(--texto);
+    font-family: inherit;
+    font-size: 15px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input::placeholder{
+    color: #a3abba;
+}
+
+input[type="email"]:focus,
+input[type="password"]:focus,
+input[type="text"]:focus{
+    outline: none;
+    border-color: var(--dourado);
+    box-shadow: 0 0 0 3px rgba(201, 162, 74, 0.2);
+}
+
+/* campo de senha com botão */
+.senha-wrap{
+    position: relative;
+}
+.senha-wrap input{
+    padding-right: 82px;
+}
+.ver-senha{
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: var(--azul-claro);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 6px 8px;
+    border-radius: 6px;
+}
+.ver-senha:hover{
+    background: var(--fundo);
+}
+
+/* lembrar / esqueceu */
+.opcoes{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    margin: 4px 0 24px;
+}
+.lembrar{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+    font-weight: 500;
+    font-size: 13px;
+    color: var(--texto-suave);
+    cursor: pointer;
+}
+.lembrar input{
+    accent-color: var(--dourado);
+    width: 16px;
+    height: 16px;
+    margin: 0;
+}
+.opcoes a{
+    color: var(--azul-claro);
+    text-decoration: none;
+    font-weight: 600;
+}
+.opcoes a:hover{
+    color: var(--dourado);
+}
+
+/* botão entrar */
+input[type="submit"]{
+    height: 48px;
+    border: none;
+    border-radius: 10px;
+    background: var(--azul);
+    color: var(--branco);
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    cursor: pointer;
+    border-bottom: 3px solid var(--dourado);
+    transition: background 0.2s, transform 0.2s;
+}
+input[type="submit"]:hover{
+    background: var(--azul-claro);
+    transform: translateY(-1px);
+}
+input[type="submit"]:active{
+    transform: translateY(0);
+}
+
+/* ===== MENSAGENS (erro / sucesso) ===== */
+.alerta{
+    padding: 12px 14px;
+    border-radius: 10px;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+.alerta.erro{
+    background: #fdecec;
+    color: #a12a2a;
+    border: 1px solid #f3c2c2;
+}
+.alerta.ok{
+    background: #ecf7ef;
+    color: #1f6b37;
+    border: 1px solid #c4e5cf;
+}
+
+/* ===== TABLET ===== */
+@media (max-width: 820px){
+    .login{
+        grid-template-columns: 1fr;
+        min-height: auto;
+        max-width: 460px;
+    }
+    .apresentacao{
+        padding: 28px;
+        gap: 28px;
+    }
+    .apresentacao h1{
+        font-size: 28px;
+    }
+    .rodape-apresentacao{
+        display: none;
+    }
+    .area-form{
+        padding: 32px 28px 36px;
+    }
+}
+
+/* ===== CELULAR ===== */
+@media (max-width: 480px){
+    body{
+        padding: 0;
+        align-items: stretch;
+    }
+    .login{
+        border-radius: 0;
+        box-shadow: none;
+        min-height: 100vh;
+        align-content: start;
+    }
+    .apresentacao{
+        padding: 24px 20px;
+    }
+    .area-form{
+        padding: 28px 20px;
+    }
+    .opcoes{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
