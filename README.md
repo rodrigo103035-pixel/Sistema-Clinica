@@ -6,4 +6,4 @@ Login
 Usuário: admin@gmail.com
 Senha: admin123
 
-É o administrador, criado sozinho quando o banco está vazio. Com ele dá para cadastrar os outros funcionários (recepcionista, enfermeiro e médico).
+Login de administrador, criado quando o banco está vazio, dentro de inc/config.php. Com ele dá para cadastrar os outros funcionários (recepcionista, enfermeiro e médico).
