@@ -1,9 +1,14 @@
 SGA - Sistema de Gestão Administrativa
 
-Trabalho da disciplina do professor Adalberto. Sistema do Hospital Einstein feito em PHP e MySQL, onde a recepção abre o atendimento, o enfermeiro faz a triagem e o médico faz a consulta.
+Trabalho Acadêmico da disciplina do professor Adalberto, desenvolvido a partir das seguintes vertentes: Programação Web, Gerenciamento de Conteúdo e Design Gráfico com Banco de Dados Implementado. 
 
-Login
+Este repositório contém um Sistema do Hospital Einstein, onde a recepção realiza os atendimentos, o enfermeiro faz as triagens e o médico realiza a consulta.
+
+LOGIN PADRÃO:
 Usuário: admin@gmail.com
 Senha: admin123
 
-Login de administrador, criado quando o banco está vazio, dentro de inc/config.php. Com ele dá para cadastrar os outros funcionários (recepcionista, enfermeiro e médico).
+Login de administrador, primeiro a ser criado quando o banco está vazio, dentro de inc/config.php. Com ele dá para cadastrar os outros funcionários (recepcionista, enfermeiro e médico).
+
+INSTALAÇÃO DO BANCO DE DADOS
+Para utilizar o projeto, primeiro importe o arquivo do banco de dados, localizado dentro da pasta banco. Nela, você encontrará o arquivo banco.sql, pronto para ser importado pelo painel do MySQL.
