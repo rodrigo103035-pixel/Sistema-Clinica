@@ -12,3 +12,16 @@ Login de administrador, primeiro a ser criado quando o banco está vazio, dentro
 
 INSTALAÇÃO DO BANCO DE DADOS
 Para utilizar o projeto, primeiro importe o arquivo do banco de dados, localizado dentro da pasta banco. Nela, você encontrará o arquivo banco.sql, pronto para ser importado pelo painel do MySQL.
+
+INFORMAÇÕES ACADÊMICAS
+
+Professor: Adalberto  
+Instituição: EEEP Dr. José Iran Costa
+Disciplinas: Programação Web, Gerenciamento de Conteúdo e Design Gráfico com Banco de Dados.
+
+DESENVOLVEDORES:
+ANA LUIZA RAMOS DE LIMA
+ANA NIVIA DE MORAES FELIX
+ITALO LIMA DOS SANTOS
+RAIANE ALVES DA SILVA
+RODRIGO ALVES DA SILVA
