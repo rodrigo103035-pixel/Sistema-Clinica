@@ -15,7 +15,7 @@ Para utilizar o projeto, primeiro importe o arquivo do banco de dados, localizad
 
 INFORMAÇÕES ACADÊMICAS
 
-Professor: Adalberto  
+Professor: Adalberto Maranhão
 Instituição: EEEP Dr. José Iran Costa
 Disciplinas: Programação Web, Gerenciamento de Conteúdo e Design Gráfico com Banco de Dados.
 
