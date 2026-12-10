@@ -3,6 +3,7 @@ SGA - Sistema de Gestão Administrativa
 Trabalho Acadêmico da disciplina do professor Adalberto, desenvolvido a partir das seguintes vertentes: Programação Web, Gerenciamento de Conteúdo e Design Gráfico com Banco de Dados Implementado. 
 
 Este repositório contém o Sistema do Hospital Einstein, onde a recepção realiza os atendimentos, o enfermeiro faz as triagens e o médico realiza a consulta.
+
  
 LOGIN PADRÃO:
 Usuário: admin@gmail.com
